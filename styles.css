@@ -1302,3 +1302,87 @@ body,.project-body p,.case-facts p,.about-body p,.contact-copy p{font-size:1rem;
   .elimu-visual .preview-empty{padding:6px}
   .elimu-visual .preview-shortcut{margin-top:5px;padding-top:4px}
 }
+
+
+/* Kenya client-focused navy + orange conversion theme */
+:root{
+  --bg:#071b33;--surface:#0d2745;--surface-2:#102f52;--text:#f5f8fc;
+  --muted:#bdc9d7;--accent:#ff8a24;--accent-2:#ffad55;--line:rgba(211,226,244,.14);
+}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{background:#071b33;color:#f5f8fc}
+.page-glow{background:radial-gradient(ellipse at 82% 5%,rgba(255,138,36,.13),transparent 36%),radial-gradient(ellipse at 5% 28%,rgba(26,92,153,.24),transparent 38%)}
+.site-header{background:rgba(7,27,51,.92);border-color:rgba(205,221,239,.13);backdrop-filter:blur(16px)}
+.brand-mark{background:#ff8a24;color:#071b33}
+.nav a{color:#dce6f1}
+.nav a:hover,.footer-links a:hover{color:#ff9a3f}
+.nav .nav-cta{background:#ff8a24;color:#071b33;border-color:#ff8a24;font-weight:800}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding-top:34px}
+.hero-portrait{order:0;width:100%;max-width:100%;height:clamp(230px,43vw,420px);min-height:0;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 60px rgba(0,0,0,.25)}
+.hero-portrait img{width:100%;height:100%;min-height:0;max-height:none;object-fit:cover;object-position:center 35%;display:block}
+.hero-main{order:1;max-width:900px}
+.hero-portrait-caption{display:none}
+.hero-headline{font-size:clamp(2.35rem,6vw,4.8rem);line-height:1.04;max-width:950px;letter-spacing:-.04em}
+.hero-headline em{color:#ff9a3f;font-style:normal}
+.eyebrow,.status-dot{color:#ffad55}
+.status-dot{background:#ff8a24}
+.hero-copy{max-width:760px;color:#d2dce8;font-size:clamp(1.05rem,2vw,1.25rem);line-height:1.7}
+.hero-proofline{color:#d0d9e5;font-size:.88rem}
+.hero-proofline i{background:#ff8a24}
+.button{min-height:54px;padding:15px 23px;border-radius:12px;font-weight:800;font-size:.98rem;letter-spacing:0}
+.button.primary{background:#ff8a24;color:#071b33;border:1px solid #ff8a24;box-shadow:0 10px 28px rgba(255,138,36,.2)}
+.button.primary:hover{background:#ffad55;border-color:#ffad55;box-shadow:0 14px 34px rgba(255,138,36,.28)}
+.button.secondary{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.3);color:#fff}
+.section-head h2,.subsection-head h3{color:#f7f9fc}
+.section-head>p,.case-lead,.case-facts p,.project-body p,.about-body p,.contact-copy p{color:#c4d0de}
+.featured-case,.project,.build-card,.design-piece,.contact-card{background:linear-gradient(145deg,#0e2a49,#0a2039);border-color:rgba(207,224,244,.14)}
+.case-visual{background:linear-gradient(145deg,#102e50,#0b213b)}
+.case-copy h3,.project-body h3,.build-card h3{color:#fff}
+.case-kicker,.case-facts span,.pricing-number{color:#ffad55}
+.stack span{background:rgba(255,138,36,.1);border-color:rgba(255,138,36,.28);color:#ffd1a4}
+.visual-note{color:#ffbd80}
+.what-i-do-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.pricing-card{min-height:310px!important;padding:28px!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:20px!important;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.pricing-card h3{font-size:1.35rem!important;margin:2px 0!important;line-height:1.2}
+.pricing-card p{font-size:.98rem!important;line-height:1.65!important;color:#d1dbe7!important;margin:0}
+.pricing-number{font-size:.72rem;font-weight:800;letter-spacing:.12em}
+.price-line{display:flex;flex-direction:column;gap:4px;margin-top:auto;padding:14px 0 4px}
+.price-line strong{font:800 1.55rem 'Manrope',sans-serif;color:#ff9a3f}
+.price-line span{font-size:.83rem;color:#c3cfdd}
+.pricing-card .button{width:100%;justify-content:center;margin-top:4px}
+.featured-price{border:1px solid rgba(255,138,36,.7)!important;background:linear-gradient(150deg,#17395d,#0b2441)!important;box-shadow:0 16px 42px rgba(0,0,0,.22)}
+.pricing-bottom-cta{display:flex;flex-direction:column;align-items:center;gap:9px;margin-top:26px;text-align:center}
+.pricing-bottom-cta p{margin:0;color:#bdc9d7;font-size:.85rem}
+.design-piece figcaption strong{color:#f5f8fc}
+.design-piece figcaption span{color:#c0ccda}
+.about-typewriter-title{color:#fff}
+.credentials>div{background:#102b49;border-color:rgba(255,255,255,.13)}
+.credentials span,.credentials small{color:#c2cede}
+.contact-card{background:radial-gradient(circle at 100% 0%,rgba(255,138,36,.14),transparent 38%),linear-gradient(145deg,#102f52,#091f38);border-color:rgba(255,138,36,.38)}
+.contact-card h2{color:#fff}
+.contact-service-note{border-color:#ff8a24}
+.footer{border-color:rgba(255,255,255,.13)}
+.footer strong{color:#fff}
+.footer span,.footer p,.footer-links a{color:#c1ccda}
+.sticky-whatsapp{position:fixed;z-index:1000;right:18px;bottom:18px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 20px;border-radius:999px;background:#ff8a24;color:#071b33;text-decoration:none;font-weight:900;font-size:.96rem;box-shadow:0 12px 35px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.18);transition:transform .2s,background .2s}
+.sticky-whatsapp:hover{transform:translateY(-3px);background:#ffad55}
+.sticky-whatsapp span{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#071b33;color:#ffad55;font-size:18px;font-weight:900}
+a:focus-visible,button:focus-visible{outline:3px solid #ffad55;outline-offset:3px}
+@media(max-width:900px){.what-i-do-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing-card:last-child{grid-column:1/-1}}
+@media(max-width:639px){
+  .hero{padding-top:24px;gap:20px}
+  .hero-portrait{height:clamp(230px,68vw,340px);border-radius:18px}
+  .hero-headline{font-size:clamp(2.15rem,9.5vw,3.15rem);line-height:1.08}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px}
+  .hero-actions .button{width:100%;justify-content:center;min-height:56px}
+  .hero-proofline{display:flex;gap:7px;font-size:.78rem;line-height:1.5}
+  .what-i-do-grid,.pricing-grid{grid-template-columns:1fr}
+  .pricing-card,.pricing-card:last-child{grid-column:auto!important;min-height:0!important;padding:24px!important}
+  .pricing-card .button,.pricing-bottom-cta .button{width:100%;min-height:56px}
+  .pricing-bottom-cta{align-items:stretch}
+  .pricing-bottom-cta p{text-align:center}
+  .sticky-whatsapp{right:12px;bottom:12px;left:12px;min-height:58px;font-size:1rem}
+  .contact-actions{display:grid;grid-template-columns:1fr}
+  .contact-actions .button{width:100%;justify-content:center;min-height:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky-whatsapp{transition:none}}
