@@ -122,3 +122,13 @@ if (aboutTypewriterText) {
     setTimeout(aboutTick, 1800);
   }
 }
+
+// Accessible design-image lightbox: tap backdrop or close button; Escape and swipe down dismiss.
+const lightbox = document.querySelector('#design-lightbox');
+const lightboxImage = lightbox?.querySelector('.lightbox-image');
+const closeLightbox = () => { if (!lightbox) return; lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden','true'); if (lightboxImage) lightboxImage.src=''; document.body.style.overflow=''; };
+document.querySelectorAll('[data-lightbox]').forEach(link => link.addEventListener('click', event => { event.preventDefault(); if (!lightbox || !lightboxImage) return; lightboxImage.src=link.href; lightboxImage.alt=link.querySelector('img')?.alt || 'Selected design'; lightbox.classList.add('open'); lightbox.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }));
+lightbox?.querySelector('.lightbox-close')?.addEventListener('click',closeLightbox);
+lightbox?.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLightbox();});
+let touchStartY=0; lightbox?.addEventListener('touchstart',event=>{touchStartY=event.changedTouches[0].clientY;},{passive:true}); lightbox?.addEventListener('touchend',event=>{if(event.changedTouches[0].clientY-touchStartY>70)closeLightbox();},{passive:true});
