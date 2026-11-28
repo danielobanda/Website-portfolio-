@@ -1221,3 +1221,7 @@ body,.project-body p,.case-facts p,.about-body p,.contact-copy p{font-size:1rem;
 @media(min-width:640px){.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero-main{order:0}.hero-portrait{order:1}.hero-portrait img{height:100%;min-height:440px;max-height:520px}.hero-headline{font-size:clamp(3rem,5.5vw,5rem)}}
 
 @media(max-width:639px){.hero-proofline{display:none}.hero-headline{font-size:clamp(2.05rem,7.6vw,2.8rem);line-height:1.14;max-width:100%}}
+
+/* AA-friendly secondary text across the existing dark surfaces */
+:root{--muted:#b7c4c9}
+.section-head>p,.hero-proofline,.case-facts span,.availability,.project-type,.project-index,.build-meta,.design-piece figcaption span,.credentials span,.credentials small,.footer span,.footer-links,.footer p,.aside-label,.current-project p,.skill-line span,.stack span,.hero-links a{color:#b7c4c9}
