@@ -1386,3 +1386,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffad55;outline-offset:3p
   .contact-actions .button{width:100%;justify-content:center;min-height:56px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticky-whatsapp{transition:none}}
+
+
+/* Keep the hero portrait visible even if the reveal observer or JavaScript is unavailable. */
+.hero-portrait{opacity:1!important;transform:none!important;visibility:visible!important}
+.hero-portrait img{opacity:1!important;visibility:visible!important}
