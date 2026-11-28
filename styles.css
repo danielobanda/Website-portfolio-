@@ -1225,3 +1225,80 @@ body,.project-body p,.case-facts p,.about-body p,.contact-copy p{font-size:1rem;
 /* AA-friendly secondary text across the existing dark surfaces */
 :root{--muted:#b7c4c9}
 .section-head>p,.hero-proofline,.case-facts span,.availability,.project-type,.project-index,.build-meta,.design-piece figcaption span,.credentials span,.credentials small,.footer span,.footer-links,.footer p,.aside-label,.current-project p,.skill-line span,.stack span,.hero-links a{color:#b7c4c9}
+
+
+/* ElimuTrack interface illustration: real product workflows, no invented learner metrics. */
+.elimu-visual .browser-shell{transform:rotate(-.6deg);max-width:650px}
+.elimu-visual .app-preview{height:410px;grid-template-columns:154px minmax(0,1fr);background:#f4f7f8;color:#17242b;overflow:hidden}
+.elimu-visual .preview-sidebar{align-items:stretch;gap:8px;padding:14px 11px;background:#111b2b;color:#d9e2ed}
+.elimu-visual .preview-brand{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.elimu-visual .preview-brand>span:last-child{display:flex;flex-direction:column;line-height:1.1}
+.elimu-visual .preview-brand b{font:700 10px 'Manrope',sans-serif;color:#f5f8fc}
+.elimu-visual .preview-brand small{font-size:8px;color:#93a3b7}
+.elimu-visual .preview-logo{width:29px;height:29px;min-width:29px;margin:0;border-radius:8px;font-size:10px}
+.elimu-visual .preview-section-label{margin:8px 0 2px;color:#7e90a8;font:700 7px 'DM Sans',sans-serif;letter-spacing:.16em}
+.elimu-visual .preview-role{display:flex;flex-direction:column;padding:8px;border:1px solid rgba(255,255,255,.07);border-radius:8px;background:rgba(255,255,255,.045)}
+.elimu-visual .preview-role b{font-size:9px;color:#f1f5f9}
+.elimu-visual .preview-role small{font-size:7px;color:#91a0b3;margin-top:3px}
+.elimu-visual .preview-nav{display:flex;align-items:center;gap:8px;min-height:23px;padding:4px 7px;border-radius:6px;color:#aab7c8;font-size:9px;white-space:nowrap}
+.elimu-visual .preview-nav b{font-weight:600}
+.elimu-visual .preview-nav.active{background:#0cbda9;color:#062b2a}
+.elimu-visual .preview-main{min-width:0;padding:15px 17px;background:#f3f6f8}
+.elimu-visual .preview-topbar{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid #e3e9ed;color:#71808c;font-size:8px}
+.elimu-visual .preview-crumb i{padding:0 5px;color:#b3bec6;font-style:normal}
+.elimu-visual .preview-connected{display:flex;align-items:center;gap:5px;color:#16836e;font-size:8px}
+.elimu-visual .preview-connected i{width:6px;height:6px;border-radius:50%;background:#20b58e}
+.elimu-visual .preview-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0}
+.elimu-visual .preview-heading>div{display:flex;flex-direction:column}
+.elimu-visual .preview-heading small{font-size:7px;letter-spacing:.12em;color:#8795a0}
+.elimu-visual .preview-heading b{margin-top:3px;font:800 17px 'Manrope',sans-serif;color:#17242b}
+.elimu-visual .preview-heading span{font-size:8px;color:#7d8a94}
+.elimu-visual .preview-add{padding:7px 9px;border-radius:7px;background:#087f70;color:#fff;font-size:8px;white-space:nowrap}
+.elimu-visual .preview-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+.elimu-visual .preview-stat{position:relative;min-height:64px;padding:10px;border:1px solid #e4eaee;border-radius:9px;background:#fff;display:flex;flex-direction:column;gap:4px}
+.elimu-visual .preview-stat small{font-size:6px;letter-spacing:.1em;color:#8b98a1}
+.elimu-visual .preview-stat>b{font:700 10px 'Manrope',sans-serif;color:#25343c}
+.elimu-visual .preview-stat>i{width:45%;height:4px;border-radius:5px;background:#edf1f3}
+.elimu-visual .preview-stat-icon{position:absolute;right:9px;top:10px;width:19px;height:19px;border-radius:6px;display:grid;place-items:center;background:#e6f5f1;color:#138873;font-size:10px}
+.elimu-visual .preview-lower{display:grid;grid-template-columns:1.15fr .85fr;gap:8px;margin-top:9px}
+.elimu-visual .preview-panel{min-width:0;min-height:112px;padding:10px;border:1px solid #e4eaee;border-radius:9px;background:#fff}
+.elimu-visual .preview-panel-head{display:flex;flex-direction:column;gap:2px}
+.elimu-visual .preview-panel-head b{font:700 9px 'Manrope',sans-serif;color:#273740}
+.elimu-visual .preview-panel-head span{font-size:7px;color:#89969f}
+.elimu-visual .preview-empty{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:4px;padding:12px 4px}
+.elimu-visual .preview-empty>span{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;background:#e9f6f2;color:#168873}
+.elimu-visual .preview-empty b{font-size:8px;color:#43515a}
+.elimu-visual .preview-empty small{font-size:7px;color:#929da5}
+.elimu-visual .preview-shortcut{display:flex;align-items:center;gap:6px;margin-top:8px;padding-top:7px;border-top:1px solid #edf0f2;color:#168873;font-size:9px}
+.elimu-visual .preview-shortcut span{flex:1;color:#46545d;font-size:7px}
+.elimu-visual .preview-shortcut i{font-style:normal;color:#98a4ac}
+@media(max-width:680px){
+  .elimu-visual{padding:18px;min-height:390px}
+  .elimu-visual .browser-shell{width:100%;transform:none}
+  .elimu-visual .browser-bar{height:34px}
+  .elimu-visual .app-preview{height:330px;grid-template-columns:112px minmax(0,1fr)}
+  .elimu-visual .preview-sidebar{padding:10px 7px;gap:5px}
+  .elimu-visual .preview-brand b{font-size:8px}
+  .elimu-visual .preview-brand small,.elimu-visual .preview-role small{font-size:6px}
+  .elimu-visual .preview-logo{width:23px;height:23px;min-width:23px;font-size:8px}
+  .elimu-visual .preview-section-label{font-size:6px;margin-top:6px}
+  .elimu-visual .preview-role{padding:6px}
+  .elimu-visual .preview-role b,.elimu-visual .preview-nav{font-size:7px}
+  .elimu-visual .preview-nav{gap:5px;min-height:19px;padding:3px 5px}
+  .elimu-visual .preview-main{padding:10px 9px}
+  .elimu-visual .preview-topbar{font-size:6px;padding-bottom:8px}
+  .elimu-visual .preview-connected{font-size:6px}
+  .elimu-visual .preview-heading{margin:10px 0}
+  .elimu-visual .preview-heading b{font-size:13px}
+  .elimu-visual .preview-heading span{font-size:6px}
+  .elimu-visual .preview-add{padding:6px;font-size:6px}
+  .elimu-visual .preview-stat{min-height:55px;padding:7px}
+  .elimu-visual .preview-stat small{font-size:5px}
+  .elimu-visual .preview-stat>b{font-size:8px}
+  .elimu-visual .preview-stat-icon{width:15px;height:15px;right:6px;top:7px;font-size:8px}
+  .elimu-visual .preview-lower{grid-template-columns:1fr;gap:6px;margin-top:7px}
+  .elimu-visual .preview-panel{min-height:76px;padding:7px}
+  .elimu-visual .preview-panel-head b{font-size:7px}
+  .elimu-visual .preview-empty{padding:6px}
+  .elimu-visual .preview-shortcut{margin-top:5px;padding-top:4px}
+}
