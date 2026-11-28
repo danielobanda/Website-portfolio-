@@ -1276,7 +1276,7 @@ body,.project-body p,.case-facts p,.about-body p,.contact-copy p{font-size:1rem;
   .elimu-visual{padding:18px;min-height:390px}
   .elimu-visual .browser-shell{width:100%;transform:none}
   .elimu-visual .browser-bar{height:34px}
-  .elimu-visual .app-preview{height:330px;grid-template-columns:112px minmax(0,1fr)}
+  .elimu-visual .app-preview{height:315px;grid-template-columns:112px minmax(0,1fr)}
   .elimu-visual .preview-sidebar{padding:10px 7px;gap:5px}
   .elimu-visual .preview-brand b{font-size:8px}
   .elimu-visual .preview-brand small,.elimu-visual .preview-role small{font-size:6px}
