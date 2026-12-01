@@ -151,3 +151,16 @@ projectFilters.forEach(button => {
     });
   });
 });
+
+
+// Keep the floating WhatsApp CTA out of the footer while preserving it elsewhere.
+const stickyWhatsApp = document.querySelector('.sticky-whatsapp');
+const siteFooter = document.querySelector('#site-footer');
+if (stickyWhatsApp && siteFooter && 'IntersectionObserver' in window) {
+  const footerVisibilityObserver = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      stickyWhatsApp.classList.toggle('is-footer-visible', entry.isIntersecting);
+    }
+  }, { root: null, threshold: 0.01 });
+  footerVisibilityObserver.observe(siteFooter);
+}
