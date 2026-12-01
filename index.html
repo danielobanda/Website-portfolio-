@@ -39,7 +39,7 @@
       <div class="hero-main reveal">
         <p class="eyebrow"><span class="status-dot"></span> KAKAMEGA, KENYA · AVAILABLE FOR PROJECTS</p>
         <h1 class="hero-headline">I Build Websites &amp; Systems For <em>Schools &amp; Small Businesses</em> In Kenya.</h1>
-        <p class="hero-copy">School system? Business website? Online shop? I design it, I build it, I make it work on phone. You start using it.</p>
+        <p class="hero-copy">Software Development • Graphic Design • AI Automation — I build systems for Schools, Shops, and Hospitality in Kenya.</p>
         <div class="hero-actions">
           <a class="button primary" href="https://wa.me/254706515865?text=Hi%20Daniel%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer">Chat Me On WhatsApp <span>↗</span></a>
           <a class="button secondary" href="#work">View My Work</a>
@@ -57,7 +57,16 @@
         <p>A multi-school platform built for Kenyan schools — student onboarding, access control, administration and finance in one system.</p>
       </div>
 
-      <article class="case-study featured-case reveal">
+
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="project-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="project-filter" type="button" data-filter="education" aria-pressed="false">Education</button>
+        <button class="project-filter" type="button" data-filter="e-commerce" aria-pressed="false">E-commerce</button>
+        <button class="project-filter" type="button" data-filter="hospitality" aria-pressed="false">Hospitality</button>
+        <button class="project-filter" type="button" data-filter="ai-automation" aria-pressed="false">AI Automation</button>
+      </div>
+
+      <article class="case-study featured-case reveal" data-project-card data-category="education">
         <div class="case-visual elimu-visual">
           <div class="browser-shell">
             <div class="browser-bar">
@@ -137,9 +146,35 @@
       </div>
 
       <div class="projects compact-projects">
-        <article class="project reveal">
+        <article class="project reveal" data-project-card data-category="e-commerce">
+          <div class="project-top"><span class="project-index">02</span><span class="project-type">E-commerce / Fashion</span></div>
+          <a class="project-visual-link" href="https://kenaline-styles.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visit Kenaline Styles">
+            <div class="project-showcase fashion-showcase" aria-hidden="true"><span>KENALINE</span><strong>STYLE<br>YOUR<br>STORY.</strong><small>FASHION · KENYA</small></div>
+          </a>
+          <div class="project-body">
+            <h3>Kenaline Styles — Fashion E-commerce</h3>
+            <p>A mobile-first fashion shop for browsing clothing and shoes by category, discovering products and shopping online.</p>
+            <div class="stack compact-stack"><span>Next.js</span><span>E-commerce</span><span>Fashion</span><span>Responsive Design</span></div>
+            <div class="project-link-row"><a href="https://kenaline-styles.vercel.app/" target="_blank" rel="noreferrer">View Live Store ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-project-card data-category="hospitality">
+          <div class="project-top"><span class="project-index">03</span><span class="project-type">Hospitality / Restaurant</span></div>
+          <a class="project-visual-link" href="https://obanda-resort-restaurant.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visit Obanda Resort and Restaurant">
+            <div class="project-showcase resort-showcase" aria-hidden="true"><span>OBANDA RESORT</span><strong>Stay.<br>Dine.<br>Unwind.</strong><small>HOSPITALITY · KENYA</small></div>
+          </a>
+          <div class="project-body">
+            <h3>Obanda Resort &amp; Restaurant — Hospitality Website</h3>
+            <p>A resort &amp; restaurant website with Menu Highlights, Gallery, Opening Hours, Location, and Table Booking / WhatsApp Reservation. Designed to help customers view food, prices, and book without calling.</p>
+            <div class="stack compact-stack"><span>Next.js</span><span>Hospitality</span><span>Booking UI</span><span>Responsive Design</span></div>
+            <div class="project-link-row"><a href="https://obanda-resort-restaurant.vercel.app/" target="_blank" rel="noreferrer">View Live Website ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-project-card data-category="ai-automation">
           <div class="project-top">
-            <span class="project-index">02</span>
+            <span class="project-index">04</span>
             <span class="project-type">AI Automation</span>
           </div>
           <div class="automation-orbit" aria-hidden="true">
