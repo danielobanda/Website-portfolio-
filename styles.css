@@ -1472,3 +1472,37 @@ html,body{max-width:100%;overflow-x:clip}
  .sticky-whatsapp{right:14px!important;bottom:14px!important;left:auto!important;width:auto;max-width:calc(100vw - 28px)}
 }
 @media(max-width:359px){.contact-actions{grid-template-columns:minmax(0,1fr)}}
+
+
+/* About portrait: render from static HTML so it does not depend on JavaScript injection. */
+#about .about-intro { opacity: 1; transform: none; }
+#about .about-photo-card {
+  display: block;
+  width: min(100%, 260px);
+  aspect-ratio: 4 / 5;
+  margin: 0 0 26px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 22px;
+  background: #f4f5f7;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, .10);
+}
+#about .about-photo-card img {
+  display: block;
+  width: 100%;
+  height: calc(100% - 43px);
+  object-fit: cover;
+  object-position: center 26%;
+}
+#about .about-photo-card figcaption {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  color: #15171b;
+  background: #fff;
+  font: 700 .88rem 'Manrope', sans-serif;
+}
+@media (max-width: 680px) {
+  #about .about-photo-card { width: min(100%, 220px); margin-bottom: 20px; }
+}
