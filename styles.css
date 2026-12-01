@@ -1391,3 +1391,39 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffad55;outline-offset:3p
 /* Keep the hero portrait visible even if the reveal observer or JavaScript is unavailable. */
 .hero-portrait{opacity:1!important;transform:none!important;visibility:visible!important}
 .hero-portrait img{opacity:1!important;visibility:visible!important}
+
+
+/* Project filters and cards */
+.project-filters{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 30px}
+.project-filter{appearance:none;border:1px solid #d6dbe2;background:#fff;color:#20242b;border-radius:999px;padding:10px 16px;min-height:42px;font:700 .88rem 'DM Sans',sans-serif;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.project-filter:hover,.project-filter.active{background:#111827;color:#fff;border-color:#111827}
+.project-filter:focus-visible{outline:3px solid #ff9a3f;outline-offset:3px}
+.project-card[hidden],[data-project-card][hidden]{display:none!important}
+.project-visual-link{display:block;text-decoration:none;color:inherit}
+.project-showcase{min-height:205px;border-radius:18px;margin:0 0 18px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.project-showcase>span,.project-showcase>small{font-size:.72rem;font-weight:800;letter-spacing:.16em}
+.project-showcase strong{font:800 clamp(2rem,5vw,3.1rem)/.95 'Manrope',sans-serif;letter-spacing:-.06em}
+.fashion-showcase{background:linear-gradient(135deg,#f1e6dc,#d8c0ae);color:#241b18}
+.resort-showcase{background:linear-gradient(135deg,#dce8dc,#a7c1a9);color:#163522}
+.project-link-row{margin-top:16px}
+.project-link-row a{font-weight:800;color:#111827;text-decoration:underline;text-underline-offset:4px}
+
+/* Clean light portfolio surface: white canvas and readable black text */
+:root{--bg:#fff;--surface:#fff;--surface-2:#f5f6f8;--text:#15171b;--muted:#555d68;--line:#e5e7eb;--accent:#ff8a24;--accent-2:#e97813}
+html,body{background:#fff!important;color:#15171b!important}
+body{background:#fff!important}
+.page-glow{display:none!important}
+.site-header{background:rgba(255,255,255,.96)!important;border-color:#e5e7eb!important;backdrop-filter:blur(14px)}
+.brand,.nav a{color:#15171b!important}
+.nav .nav-cta{background:#ff8a24!important;color:#15171b!important;border-color:#ff8a24!important}
+.hero-headline,.section-head h2,.subsection-head h3,.case-copy h3,.project-body h3,.build-card h3,.about-typewriter-title,.contact-card h2,.footer strong{color:#15171b!important}
+.hero-copy,.section-head>p,.case-lead,.case-facts p,.project-body p,.about-body p,.contact-copy p,.footer span,.footer p{color:#4b5563!important}
+.featured-case,.project,.build-card,.design-piece,.contact-card,.credentials>div{background:#fff!important;color:#15171b!important;border-color:#e5e7eb!important;box-shadow:0 12px 34px rgba(15,23,42,.06)}
+.case-visual{background:#f4f5f7!important}
+.stack span{background:#fff4e9!important;border-color:#ffd2a8!important;color:#7c3c08!important}
+.credentials span,.credentials small,.footer-links a{color:#4b5563!important}
+.contact-card{background:#fff!important}
+.button.primary{background:#ff8a24!important;border-color:#ff8a24!important;color:#15171b!important}
+.button.secondary{background:#fff!important;border-color:#cbd5e1!important;color:#15171b!important}
+.sticky-whatsapp{background:#ff8a24!important;color:#15171b!important}
+@media(max-width:680px){.project-filters{gap:7px}.project-filter{padding:9px 12px;font-size:.82rem}.project-showcase{min-height:180px}}
