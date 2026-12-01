@@ -164,3 +164,62 @@ if (stickyWhatsApp && siteFooter && 'IntersectionObserver' in window) {
   }, { root: null, threshold: 0.01 });
   footerVisibilityObserver.observe(siteFooter);
 }
+
+
+// Add Daniel's profile photograph to the About section, never the hero.
+const aboutIntro = document.querySelector('#about .about-intro');
+if (aboutIntro && !aboutIntro.querySelector('.about-photo-card')) {
+  const photoCard = document.createElement('figure');
+  photoCard.className = 'about-photo-card';
+
+  const photo = document.createElement('img');
+  photo.src = 'assets/profile/daniel-obanda-profile.jpg';
+  photo.alt = 'Portrait of Daniel Obanda Mabinda';
+  photo.width = 320;
+  photo.height = 420;
+  photo.loading = 'lazy';
+  photo.decoding = 'async';
+
+  const caption = document.createElement('figcaption');
+  caption.textContent = 'Daniel Obanda Mabinda';
+
+  photoCard.append(photo, caption);
+  const eyebrow = aboutIntro.querySelector('.eyebrow');
+  if (eyebrow) eyebrow.after(photoCard);
+  else aboutIntro.prepend(photoCard);
+}
+
+// Keep the profile photo crisp, contained and responsive.
+const profileStyles = document.createElement('style');
+profileStyles.textContent = `
+  #about .about-photo-card {
+    width: min(100%, 260px);
+    aspect-ratio: 4 / 5;
+    margin: 0 0 26px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 22px;
+    background: #f4f5f7;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, .10);
+  }
+  #about .about-photo-card img {
+    display: block;
+    width: 100%;
+    height: calc(100% - 43px);
+    object-fit: cover;
+    object-position: center 26%;
+  }
+  #about .about-photo-card figcaption {
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    color: #15171b;
+    background: #fff;
+    font: 700 .88rem 'Manrope', sans-serif;
+  }
+  @media (max-width: 680px) {
+    #about .about-photo-card { width: min(100%, 220px); margin-bottom: 20px; }
+  }
+`;
+document.head.append(profileStyles);
