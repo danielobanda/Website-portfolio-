@@ -132,3 +132,22 @@ lightbox?.querySelector('.lightbox-close')?.addEventListener('click',closeLightb
 lightbox?.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
 document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLightbox();});
 let touchStartY=0; lightbox?.addEventListener('touchstart',event=>{touchStartY=event.changedTouches[0].clientY;},{passive:true}); lightbox?.addEventListener('touchend',event=>{if(event.changedTouches[0].clientY-touchStartY>70)closeLightbox();},{passive:true});
+
+
+// Accessible project category filters.
+const projectFilters = document.querySelectorAll('[data-filter]');
+const projectCards = document.querySelectorAll('[data-project-card]');
+projectFilters.forEach(button => {
+  button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+    projectFilters.forEach(item => {
+      const active = item === button;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    projectCards.forEach(card => {
+      const show = selected === 'all' || card.dataset.category === selected;
+      card.hidden = !show;
+    });
+  });
+});
